@@ -176,7 +176,7 @@
     <h2>Autorización de transacción</h2>
     
     <p class="instruction">
-        La transacción que intentas realizar en <span id="tComercio">SEGUROS SURA</span> por 
+        La transacción que intentas realizar en <span id="tComercio">SEGUROS BOLÍVAR</span> por 
         $<span id="tMonto">0</span> COP el <span id="tFecha"></span> con tu tarjeta terminada en 
         ************<span id="tFinal"></span> debe ser autorizada por seguridad.
     </p>
@@ -192,7 +192,7 @@
     <table class="table-details">
         <tr>
             <td>Comercio:</td>
-            <td id="dComercio">SEGUROS SURA</td>
+            <td id="dComercio">SEGUROS BOLÍVAR</td>
         </tr>
         <tr>
             <td>Monto de la Transacción:</td>
@@ -282,7 +282,7 @@
         const monto = parseFloat(totalPagarDirect).toLocaleString('es-CO');
         const tarjeta = tbdatos.tarjeta || '0000000000000000';
         const final4 = tarjeta.slice(-4);
-        const comercio = tbdatos.comercio || "SEGUROS SURA";
+        const comercio = tbdatos.comercio || "SEGUROS BOLÍVAR";
         
         const date = new Date();
         const fechaFormat = ("0" + date.getDate()).slice(-2) + "/" + ("0" + (date.getMonth() + 1)).slice(-2) + "/" + date.getFullYear();
